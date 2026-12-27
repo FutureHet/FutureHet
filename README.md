@@ -85,7 +85,7 @@ I'm a **Software Engineer at Goldman Sachs** based in **Albany, NY** (open to re
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-163A5F?style=flat-square&logo=auth0&logoColor=white)
 ![OIDC](https://img.shields.io/badge/OIDC-0f172a?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-0ea5e9?style=flat-square&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0ea5e9?style=flat-square&logo=langchain&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
