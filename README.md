@@ -45,7 +45,7 @@ I'm a **Software Engineer at Goldman Sachs** based in **Albany, NY** (open to re
     <td width="50%" valign="top">
       <h3>🏎️ <a href="https://futurehet.github.io/cs-drive/">CS-Drive</a></h3>
       <p>Interactive 6-track drivable CS &amp; AI learning campus with <strong>17 live simulators</strong> covering Transformer attention, CNN, RAG, Dijkstra/A*, LSM vs. B+Tree, MVCC, and TLS 1.3.</p>
-      <a href="https://futurehet.github.io/cs-drive/"><img src="https://img.shields.io/badge/Live_Demo-0ea5e9?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Live Demo"/></a>
+      <a href="https://futurehet.github.io/cs-drive/"><img src="assets/badges/live-demo.svg" alt="Live Demo"/></a>
       <a href="https://github.com/FutureHet/cs-drive"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&amp;logo=github" alt="Source"/></a>
       <img src="https://img.shields.io/badge/Canvas_2D-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="Canvas 2D"/>
     </td>
@@ -54,14 +54,14 @@ I'm a **Software Engineer at Goldman Sachs** based in **Albany, NY** (open to re
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://futurehet.github.io/KafkaEngineSim/">KafkaEngineSim</a></h3>
       <p>Browser-based Kafka cluster simulator modeling brokers, partitions, controller failover election, leader rebalancing, and live consumer-group offset lag.</p>
-      <a href="https://futurehet.github.io/KafkaEngineSim/"><img src="https://img.shields.io/badge/Live_Demo-0ea5e9?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Live Demo"/></a>
+      <a href="https://futurehet.github.io/KafkaEngineSim/"><img src="assets/badges/live-demo.svg" alt="Live Demo"/></a>
       <a href="https://github.com/FutureHet/KafkaEngineSim"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&amp;logo=github" alt="Source"/></a>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://futurehet.github.io/Het_Patel_Portfolio/">Het_Patel_Portfolio</a></h3>
       <p>Split-screen portfolio featuring a <code>⌘K</code> command palette, clickable SVG architecture diagrams, a live LLM validator sandbox, and CI-compiled LaTeX resume.</p>
-      <a href="https://futurehet.github.io/Het_Patel_Portfolio/"><img src="https://img.shields.io/badge/Live_Site-0ea5e9?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Live Site"/></a>
+      <a href="https://futurehet.github.io/Het_Patel_Portfolio/"><img src="assets/badges/live-site.svg" alt="Live Site"/></a>
       <a href="https://github.com/FutureHet/Het_Patel_Portfolio"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&amp;logo=github" alt="Source"/></a>
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"/>
     </td>
@@ -83,9 +83,9 @@ I'm a **Software Engineer at Goldman Sachs** based in **Albany, NY** (open to re
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-163A5F?style=flat-square&logo=auth0&logoColor=white)
-![OIDC](https://img.shields.io/badge/OIDC-0f172a?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-0ea5e9?style=flat-square&logo=langchain&logoColor=white)
+![OAuth 2.0](assets/badges/oauth2.svg)
+![OIDC](assets/badges/oidc.svg)
+![RAG](assets/badges/rag.svg)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
