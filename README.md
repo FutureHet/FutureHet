@@ -1,57 +1,41 @@
-<h1 align="center">Hey, I'm Het Patel <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30px"></h1> 
-<!-- <h2 align="center">Changing the world one pixel at a time!</h2> -->
+# Het Patel
 
+**Software Engineer @ Goldman Sachs** — Backend Systems, Identity Infrastructure & Applied AI  
+Albany, NY (Open to Relocation) · M.S. Computer Science, SUNY Albany (3.97 GPA) · Ex-Samsung R&D
 
-   [**You like what you see? Nominate me for GitHub Stars!**](https://stars.github.com/nominate/)
-   
-   ## :wave: About Me 
-<a href="https://twitter.com/HetNileshkumar" target="_blank"><img src="https://cdn2.iconfinder.com/data/icons/social-media-2199/64/social_media_isometric_6-twitter-512.png" height="120px" width="120px" alt="Twitter" align="right"></a><a href="https://www.linkedin.com/in/het-patel-913877172/" target="_blank"><img src="https://cdn2.iconfinder.com/data/icons/social-media-2199/64/social_media_isometric_14-linkedin-512.png" height="120px" width="120px" alt="Twitter" align="right"></a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-futurehet.github.io-0f172a?style=flat-square)](https://futurehet.github.io/Het_Patel_Portfolio/)
+[![Resume PDF](https://img.shields.io/badge/Resume-PDF-163A5F?style=flat-square)](https://futurehet.github.io/Het_Patel_Portfolio/Het_Patel_Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Het%20Patel-0A66C2?style=flat-square)](https://linkedin.com/in/het-patel-913877172)
+[![Email](https://img.shields.io/badge/Email-hetpatel30401%40gmail.com-334155?style=flat-square)](mailto:hetpatel30401@gmail.com)
 
-![](https://visitor-badge.glitch.me/badge?page_id=FutureHet)
+---
 
-<br />
+### What I Build
+- **Applied AI & Document Pipelines:** Built a Python extraction pipeline (`DocuSign APIs`, `AWS Textract`, vector search, LLM APIs) automating field verification across 16,000+ client documents for 1,100 accounts — estimated to save **16,500+ advisor hours annually** — paired with a React review workflow that captures corrections as structured evaluation datasets.
+- **Backend Services & Identity:** Migrated legacy SOAP services to versioned **Java / Spring Boot** REST microservices with zero unplanned downtime; automated **OAuth 2.0 / OIDC** provisioning for **1,000+ internal users** (`-17%` gateway authorization failures) and added multi-stage request validation and E2E API tests.
+- **Developer Tooling & CI/CD:** Parallelized multi-threaded Linux builds in GitLab CI/CD (`-20%` average job duration), adopted agentic coding workflows (`Devin`), and built a Python CI stage that summarizes repo changes via an internal LLM API and publishes updated docs to GitLab Pages on merge to `main`.
 
-Hiii...., i'm Het Patel, a passionate final-year Computer Science and Engineering student from Gujarat, India. My passion for software lies with dreaming up ideas and making them come true with elegant interfaces. I learned a lot from the open-source community and love to collaborate with amazing mindset, that's why I am an open-source enthusiast.
-  
-  <img align="right" alt="GIF" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/source.gif?cid=ecf05e477b0ns3wmygqktir21k4ino3z6ertc6kn8sp9gkc5&rid=source.gif&ct=g?raw=true" width="500" height="320" />
-     
-- 💬 ask me about anything, i am happy to help;
+---
 
-<br> 
+### Featured Open-Source Projects
 
-## 🛠 &nbsp;Tech Stack
+| Project | Stack | What It Demonstrates | Links |
+| :--- | :--- | :--- | :--- |
+| **[earnings-intel](https://github.com/FutureHet/earnings-intel)** | Python, FastAPI, PostgreSQL / `pgvector`, XBRL | Point-in-time SEC filing intelligence separating deterministic XBRL math from hybrid RAG (`pgvector` + Postgres FTS + RRF + `bge-reranker-base`), with a strict numeric/citation validator and CI gates (`ruff`, `mypy --strict`, `pytest`). | [Source](https://github.com/FutureHet/earnings-intel) |
+| **[CS-Drive](https://futurehet.github.io/cs-drive/)** | JS ES Modules, Canvas 2D, SVG | Interactive 6-track CS & AI learning campus with **17 live simulators** (Transformer attention, CNN, RAG, Dijkstra/A*, Kafka log, consistent hashing, LSM vs. B+Tree, MVCC, TLS 1.3/QUIC, LRU/Bloom filter). | [Live](https://futurehet.github.io/cs-drive/) · [Source](https://github.com/FutureHet/cs-drive) |
+| **[KafkaEngineSim](https://futurehet.github.io/KafkaEngineSim/)** | TypeScript, React, Vite | Browser-based distributed Kafka simulator modeling brokers, partitions, controller failover election, leader rebalancing, and live consumer-group offset lag. | [Live](https://futurehet.github.io/KafkaEngineSim/) · [Source](https://github.com/FutureHet/KafkaEngineSim) |
+| **[Het_Patel_Portfolio](https://futurehet.github.io/Het_Patel_Portfolio/)** | HTML, CSS, Vanilla JS, GitHub Actions | Split-screen portfolio with `⌘K` grounded Q&A, interactive SVG architecture diagrams, a live LLM numeric-validator sandbox, and CI-compiled LaTeX resume PDF. | [Live](https://futurehet.github.io/Het_Patel_Portfolio/) · [Source](https://github.com/FutureHet/Het_Patel_Portfolio) |
 
-- 💻 &nbsp;
-  ![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=C%2B%2B&logoColor=00599C)
-  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-  ![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=Java&logoColor=007396)
-- 🌐 &nbsp;
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-  ![Bootstrap](https://img.shields.io/badge/-Bootstrap-333333?style=flat&logo=bootstrap&logoColor=563D7C)
-  ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-- 🛢 &nbsp;
-  ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-- ⚙️ &nbsp;
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-- 🔧 &nbsp;
-  ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
+---
 
-<br/>
+### Core Stack
+- **Languages:** `Java` · `Python` · `SQL (PostgreSQL, MySQL)` · `TypeScript` · `JavaScript` · `C++` · `Bash`
+- **Backend & Security:** `Spring Boot` · `FastAPI` · `REST` · `GraphQL (Netflix DGS)` · `OAuth 2.0 / OIDC` · `RBAC` · `JUnit`
+- **AI / ML & Retrieval:** `LLM APIs` · `RAG` · `Hybrid Search (BM25, pgvector, RRF, Reranking)` · `Eval Pipelines` · `MCP` · `PyTorch` · `TensorFlow`
+- **Cloud & Frontend:** `AWS (Textract, S3, Lambda)` · `Docker` · `Kubernetes` · `GitLab CI/CD` · `GitHub Actions` · `Linux` · `React` · `Vite`
 
-  [![Het's GitHub activity graph](https://activity-graph.herokuapp.com/graph?username=FutureHet&theme=github)](https://git.io/FutureHet)
-   <br />
-   <br />
-   [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=FutureHet&theme=prussian&hide_border=true)](https://git.io/streak-stats)
-   <br />
-   <br />
-   
-   
+---
 
-## 🏆 My Status
-
-![Het's GitHub stats](https://github-readme-stats.vercel.app/api?username=FutureHet&show_icons=true&theme=prussian) &nbsp;&nbsp; ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FutureHet&layout=compact&theme=prussian)
-
-![Skyline](github-metrics.svg)
+### Highlights & Writing
+- **Kaggle Plant Pathology 2021:** Ranked **#82 / 1,600+ teams (Top 5%)** using a PyTorch DenseNet-169 ensemble.
+- **GeeksforGeeks Author:** [*Running Median — Count of Array Elements ≥ 2× Median of k Trailing Elements*](https://www.geeksforgeeks.org/dsa/count-of-array-elements-greater-than-or-equal-to-twice-the-median-of-k-trailing-array-elements/) (streaming heap algorithms & complexity analysis).
