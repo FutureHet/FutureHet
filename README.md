@@ -19,7 +19,7 @@
 
 <img align="right" alt="Coding animation" width="320" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" />
 
-I'm a **Software Engineer at Goldman Sachs** based in **Albany, NY** (open to relocation), building backend systems, developer tooling, and applied AI tools.
+I'm a **Software Engineer at Goldman Sachs** based in **New York, NY** (open to relocation), building backend systems, developer tooling, and applied AI tools.
 
 - 🎓 M.S. in Computer Science, **SUNY Albany** · ex-**Samsung R&D**
 - 🛠️ Outside of work, I build interactive **CS/AI simulators** and **open-source retrieval tools**
@@ -35,11 +35,13 @@ I'm a **Software Engineer at Goldman Sachs** based in **Albany, NY** (open to re
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/FutureHet/earnings-intel">earnings-intel</a></h3>
-      <p>Point-in-time SEC filing analyzer combining deterministic XBRL math with hybrid RAG (<code>pgvector</code> + FTS + RRF + reranker) and a strict numeric/citation validator.</p>
+      <h3>📊 <a href="https://futurehet.github.io/earnings-intel/">earnings-intel (v1.0.0)</a></h3>
+      <p>Full-stack point-in-time SEC filing intelligence platform (9 interactive workspaces): deterministic XBRL math, hybrid RAG (<code>pgvector</code> + FTS + RRF + reranker), numeric/citation validator, 115-item eval gate, 8-K/Form 4 feeds, and valuation multiples.</p>
+      <a href="https://futurehet.github.io/earnings-intel/"><img src="assets/badges/live-demo.svg" alt="Live Demo"/></a>
       <a href="https://github.com/FutureHet/earnings-intel"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&amp;logo=github" alt="Source"/></a>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"/>
       <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="pgvector"/>
     </td>
     <td width="50%" valign="top">
@@ -120,6 +122,7 @@ I'm a **Software Engineer at Goldman Sachs** based in **Albany, NY** (open to re
 
 - 📝 **GeeksforGeeks:** [Running Median — Count of Array Elements ≥ 2× Median of k Trailing Elements](https://www.geeksforgeeks.org/dsa/count-of-array-elements-greater-than-or-equal-to-twice-the-median-of-k-trailing-array-elements/)
 - 🏅 **Kaggle:** Plant Pathology 2021 — **#82 / 1,600+ teams (Top 5%)** with PyTorch DenseNet-169
+- 📜 **Certifications (Dec 2026):** Anthropic *Claude on Google Cloud* · Anthropic *AI Fluency: Framework & Foundations* · Oracle *OCI Agentic AI Foundations Associate*
 
 <div align="center">
   <br/>
